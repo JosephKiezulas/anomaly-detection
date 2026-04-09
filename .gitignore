@@ -1,0 +1,6 @@
+*.cfile
+*.npy
+*.pt
+__pycache__/
+results/
+.ipynb_checkpoints/
